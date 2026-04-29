@@ -1,0 +1,17 @@
+station_id,latitude,longitude,species_name,species_code,abundance,biomass_kg,length_cm,weight_g,life_stage,sample_date,gear_type
+ST001,10.1234,76.2345,Sardinella longiceps,SL001,150,25.5,12.5,170,adult,2023-01-15,cast_net
+ST002,10.2234,76.3345,Rastrelliger kanagurta,RK001,80,18.2,18.0,227.5,adult,2023-01-15,trawl
+ST003,10.3234,76.4345,Epinephelus tauvina,ET001,25,45.0,35.0,1800,adult,2023-01-16,line
+ST004,10.4234,76.5345,Sardinella longiceps,SL001,200,34.0,13.0,170,adult,2023-01-16,cast_net
+ST005,10.5234,76.6345,Carangoides malabaricus,CM001,45,32.5,28.0,722,adult,2023-01-17,trawl
+ST006,9.9234,76.1345,Rastrelliger kanagurta,RK001,95,21.6,19.0,227.5,adult,2023-01-17,trawl
+ST007,10.6234,76.7345,Lutjanus johnii,LJ001,30,38.5,30.0,1283,adult,2023-01-18,line
+ST008,10.7234,76.8345,Sardinella longiceps,SL001,175,29.8,12.8,170,adult,2023-01-18,cast_net
+ST009,9.8234,76.0345,Epinephelus tauvina,ET001,20,36.0,33.0,1800,adult,2023-01-19,line
+ST010,10.8234,76.9345,Carangoides malabaricus,CM001,50,36.1,29.0,722,adult,2023-01-19,trawl
+ST011,10.1234,76.2345,Sardinella longiceps,SL001,180,30.6,13.2,170,adult,2023-02-15,cast_net
+ST012,10.2234,76.3345,Rastrelliger kanagurta,RK001,85,19.3,18.5,227.5,adult,2023-02-15,trawl
+ST013,10.3234,76.4345,Lutjanus johnii,LJ001,35,44.9,31.0,1283,adult,2023-02-16,line
+ST014,10.4234,76.5345,Sardinella longiceps,SL001,220,37.4,13.5,170,adult,2023-02-16,cast_net
+ST015,10.5234,76.6345,Carangoides malabaricus,CM001,55,39.7,30.0,722,adult,2023-02-17,trawl
+

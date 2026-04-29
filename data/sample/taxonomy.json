@@ -1,0 +1,73 @@
+[
+  {
+    "species_name": "Sardinella longiceps",
+    "species_code": "SL001",
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Clupeiformes",
+    "family": "Clupeidae",
+    "genus": "Sardinella",
+    "description": "Indian oil sardine, commonly found in coastal waters of the Indian Ocean",
+    "distribution": ["Indian Ocean", "Arabian Sea", "Bay of Bengal"],
+    "habitat": "Coastal pelagic waters",
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_name": "Rastrelliger kanagurta",
+    "species_code": "RK001",
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Scombriformes",
+    "family": "Scombridae",
+    "genus": "Rastrelliger",
+    "description": "Indian mackerel, important commercial fish species",
+    "distribution": ["Indian Ocean", "Western Pacific"],
+    "habitat": "Pelagic, coastal waters",
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_name": "Epinephelus tauvina",
+    "species_code": "ET001",
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Perciformes",
+    "family": "Serranidae",
+    "genus": "Epinephelus",
+    "description": "Greasy grouper, demersal reef fish",
+    "distribution": ["Indo-Pacific"],
+    "habitat": "Coral reefs, rocky areas",
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_name": "Carangoides malabaricus",
+    "species_code": "CM001",
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Carangiformes",
+    "family": "Carangidae",
+    "genus": "Carangoides",
+    "description": "Malabar trevally, coastal pelagic fish",
+    "distribution": ["Indian Ocean"],
+    "habitat": "Coastal waters, reefs",
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_name": "Lutjanus johnii",
+    "species_code": "LJ001",
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Perciformes",
+    "family": "Lutjanidae",
+    "genus": "Lutjanus",
+    "description": "John's snapper, reef-associated fish",
+    "distribution": ["Indo-West Pacific"],
+    "habitat": "Coral reefs, rocky areas",
+    "conservation_status": "Least Concern"
+  }
+]
+
